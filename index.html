@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atahualpa: Memoria hist&#xf3;rica a trav&#xe9;s de recursos did&#xe1;cticos digitales</title>
+<meta name="description" content="Plataforma educativa del libro &#xab;Atahualpa: Memoria hist&#xf3;rica a trav&#xe9;s de recursos did&#xe1;cticos digitales&#xbb;. Recorre el Qhapaq &#xd1;an, vive Cajamarca 1532, juega El Chasqui, gana insignias y descarga el libro.">
+<meta property="og:title" content="Atahualpa: Memoria hist&#xf3;rica">
+<meta property="og:description" content="Aprende jugando la historia del Inca del norte. Gana insignias, juega El Chasqui y descarga el libro completo.">
+<meta property="og:image" content="img/portada.webp">
+<meta name="theme-color" content="#f4ead8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes-tipo/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div id="precarga" aria-hidden="true">
+  <div class="pre-quipu"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p>Atando los nudos de la memoria<b id="precargaPct">0</b></p>
+</div>
+
+<!-- NAVEGACI&#xd3;N CON PROGRESO -->
+<header id="nav">
+  <a href="#inicio" class="marca" aria-label="Inicio"><span class="marca-sol"></span><span>Atahualpa</span></a>
+  <nav id="menu">
+    <a href="#camino">Historia</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#cajamarca">Cajamarca</a>
+    <a href="#libreria">Cap&#xed;tulos</a>
+    <a href="#aula">En el aula</a>
+    <a href="#autores">Autores</a>
+    <a href="#arcade" class="nav-juega">Arcade</a>
+  </nav>
+  <button class="mi-progreso" id="btnInsignias" aria-label="Ver mis insignias">
+    <span class="mp-txt"><b id="mpNum">0</b>/<span id="mpTotal">9</span> insignias</span>
+    <span class="mp-riel"><span id="mpBarra"></span></span>
+  </button>
+  <button id="hamburguesa" aria-label="Abrir men&#xfa;"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section id="inicio" class="hero">
+  <div class="hero-fondo" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="hero-chip"><span class="punto"></span>Libro + plataforma educativa &#xb7; Universidad de Guayaquil</p>
+      <h1 class="hero-titulo"><span class="ht-1">Atahualpa</span><span class="ht-2">el Inca del norte</span></h1>
+      <p class="hero-bajada">Aprende su historia como nunca te la contaron: recorre el Qhapaq &#xd1;an, vive Cajamarca 1532 escena por escena, corre como chasqui y gana insignias mientras descubres el libro <i>Memoria hist&#xf3;rica a trav&#xe9;s de recursos did&#xe1;cticos digitales</i>.</p>
+      <div class="hero-cta">
+        <a href="#arcade" class="btn btn-terra">&#x25b6; Jugar El Chasqui</a>
+        <a href="#camino" class="btn btn-borde">Empezar a aprender</a>
+      </div>
+    </div>
+    <div class="hero-collage" id="heroCollage" aria-hidden="true">
+      <figure class="foto f1" data-p="18"><img src="img/img-06.webp" alt=""><figcaption>El Inca del norte</figcaption></figure>
+      <figure class="foto f2" data-p="10"><img src="img/img-18-s.webp" alt=""><figcaption>Qhapaq &#xd1;an</figcaption></figure>
+      <figure class="foto f3" data-p="26"><img src="img/img-20-s.webp" alt=""><figcaption>El rescate</figcaption></figure>
+      <span class="sticker s1">1532</span>
+      <span class="sticker s2">+ 9 insignias</span>
+    </div>
+  </div>
+  <div class="tocapu-banda" aria-hidden="true"></div>
+</section>
+
+<!-- CAMINOS -->
+<section class="rutas contenedor">
+  <a href="#camino" class="ruta r-verde"><span class="ruta-ico">&#x2301;</span><b>Aprende</b><span>L&#xed;nea de tiempo, mapa y Cajamarca</span><i>&#x2192;</i></a>
+  <a href="#arcade" class="ruta r-terra"><span class="ruta-ico">&#x2726;</span><b>Juega</b><span>El Chasqui, quiz con constancia y 3 retos</span><i>&#x2192;</i></a>
+  <a href="#libreria" class="ruta r-mostaza"><span class="ruta-ico">&#x2752;</span><b>Lee</b><span>10 cap&#xed;tulos y el PDF completo gratis</span><i>&#x2192;</i></a>
+</section>
+
+<!-- CIFRAS -->
+<section class="cifras contenedor" id="cifras">
+  <div class="cifra c1"><b data-contar="10">0</b><span>cap&#xed;tulos</span></div>
+  <div class="cifra c2"><b data-contar="12">0</b><span>autores</span></div>
+  <div class="cifra c3"><b data-contar="314">0</b><span>p&#xe1;ginas</span></div>
+  <div class="cifra c4"><b data-contar="31">0</b><span>ilustraciones</span></div>
+  <div class="cifra c5"><b data-contar="696">0</b><span>estudiantes encuestados</span></div>
+</section>
+
+<!-- MISI&#xd3;N / INSIGNIAS -->
+<section class="mision contenedor" id="mision">
+  <div class="mision-txt">
+    <h2 class="titulo">Tu misi&#xf3;n: <span class="resalta">9 insignias</span></h2>
+    <p>Cada secci&#xf3;n esconde un reto. Recorre la historia, explora el mapa, juega y lee: tu avance se guarda en este dispositivo.</p>
+  </div>
+  <div class="insignias" id="insigniasGrid"></div>
+</section>
+
+<!-- CAMINO (L&#xcd;NEA DE TIEMPO) -->
+<section id="camino" class="seccion camino">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">01</span><div><h2 class="titulo">El camino de Atahualpa</h2><p class="bajada">16 momentos, del norte andino al mito del retorno. Toca cada parada para abrirla.</p></div></div>
+    <div class="ruta-tiempo" id="rutaTiempo"></div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="mapa" class="seccion mapa-sec">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">02</span><div><h2 class="titulo">Donde se jug&#xf3; la historia</h2><p class="bajada">Toca los lugares del mapa. La l&#xed;nea punteada sigue el Qhapaq &#xd1;an, el camino que un&#xed;a el imperio.</p></div></div>
+    <div class="mapa-grid">
+      <div class="mapa-caja"><svg id="mapaSvg" role="img" aria-label="Mapa de Ecuador y Per&#xfa; con los lugares de la historia de Atahualpa"></svg><p class="mapa-nota">Mapa de referencia. Ubicaciones aproximadas; ruta ilustrativa.</p></div>
+      <div class="lugar-panel" id="lugarPanel" aria-live="polite"></div>
+    </div>
+    <div class="suyos">
+      <div class="suyos-cab"><h3>Tahuantinsuyo: las cuatro regiones</h3><p>El imperio se organizaba en cuatro suyos alrededor del Cusco.</p></div>
+      <div class="suyos-grid">
+        <svg id="chakana" viewBox="0 0 400 400" role="img" aria-label="Chakana de los cuatro suyos"></svg>
+        <div><div class="suyo-tabs" id="suyoTabs" role="tablist"></div><div class="suyo-txt" id="suyoTxt" aria-live="polite"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAJAMARCA -->
+<section id="cajamarca" class="cajamarca">
+  <div class="caja-fijo">
+    <div class="caja-imgs" id="cajaImgs"></div>
+    <div class="caja-velo"></div>
+    <div class="caja-titulo"><span class="numero-sec claro">03</span><h2>Cajamarca, 1532</h2><div class="caja-puntos" id="cajaPuntos"></div></div>
+  </div>
+  <div class="caja-escenas" id="cajaEscenas"></div>
+</section>
+
+<!-- FRASES -->
+<section class="frases" aria-label="Frases del libro"><div class="frases-cinta" id="frasesCinta"></div></section>
+
+<!-- LIBRER&#xcd;A -->
+<section id="libreria" class="seccion libreria">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">04</span><div><h2 class="titulo">El libro, cap&#xed;tulo por cap&#xed;tulo</h2><p class="bajada">Saca un tomo del librero: resumen, ideas clave e &#xed;ndice que te lleva a la p&#xe1;gina exacta del PDF.</p></div></div>
+  </div>
+  <div class="estante-caja"><div class="estante" id="estante"></div><div class="repisa"></div></div>
+  <div class="contenedor galeria-cab"><h3 class="sub-titulo">Las 31 ilustraciones del libro</h3></div>
+  <div class="gal-pista" id="galPista"></div>
+</section>
+
+<!-- EN EL AULA -->
+<section id="aula" class="seccion aula">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">05</span><div><h2 class="titulo">&#xbf;Funcion&#xf3; en el aula?</h2><p class="bajada">El libro aplic&#xf3; el recurso digital con estudiantes de la Universidad de Guayaquil. Esto encontr&#xf3; (cap&#xed;tulo 7).</p></div></div>
+    <div class="aula-top" id="aulaTop"></div>
+    <div class="aula-fases" id="aulaFases"></div>
+    <div class="aula-graficos" id="aulaGraficos"></div>
+    <div class="voces" id="voces"></div>
+    <h3 class="sub-titulo">C&#xf3;mo est&#xe1; armado el recurso did&#xe1;ctico</h3>
+    <div class="componentes" id="componentes"></div>
+  </div>
+</section>
+
+<!-- AUTORES -->
+<section id="autores" class="seccion autores">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">06</span><div><h2 class="titulo">Doce docentes detr&#xe1;s del libro</h2><p class="bajada">Universidad de Guayaquil. Toca una cara para conocer a cada autor.</p></div></div>
+    <div class="caras" id="caras" role="tablist"></div>
+    <div class="autor-panel" id="autorPanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ARCADE -->
+<section id="arcade" class="seccion arcade">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec claro">07</span><div><h2 class="titulo">Arcade de la memoria</h2><p class="bajada">Juega, aprende del libro y gana insignias. Todo funciona en el celular.</p></div></div>
+    <div class="arcade-menu" role="tablist" id="arcadeMenu">
+      <button class="cartucho activo" data-juego="chasqui"><span class="c-ico">&#x1f3c3;</span><b>El Chasqui</b><small>Corre el Qhapaq &#xd1;an</small></button>
+      <button class="cartucho" data-juego="quiz"><span class="c-ico">&#x1f3c6;</span><b>Desaf&#xed;o Amauta</b><small>Quiz con constancia</small></button>
+      <button class="cartucho" data-juego="ordena"><span class="c-ico">&#x1f9f6;</span><b>Quipu del tiempo</b><small>Ordena la historia</small></button>
+      <button class="cartucho" data-juego="glosario"><span class="c-ico">&#x1f4ac;</span><b>Habla andino</b><small>24 palabras</small></button>
+      <button class="cartucho" data-juego="memoria"><span class="c-ico">&#x1f9e9;</span><b>Memoria</b><small>Une las parejas</small></button>
+    </div>
+    <div class="pantalla">
+      <div class="juego activo" id="juego-chasqui"></div>
+      <div class="juego" id="juego-quiz"></div>
+      <div class="juego" id="juego-ordena"></div>
+      <div class="juego" id="juego-glosario"></div>
+      <div class="juego" id="juego-memoria"></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOMENDACIONES -->
+<section id="futuro" class="seccion futuro">
+  <div class="contenedor">
+    <div class="cabeza"><span class="numero-sec">08</span><div><h2 class="titulo">Lo que el libro propone</h2><p class="bajada">Recomendaciones para docentes e instituciones.</p></div></div>
+    <div class="reco-grid" id="recoGrid"></div>
+  </div>
+</section>
+
+<!-- DESCARGA -->
+<section id="descarga" class="seccion descarga">
+  <div class="contenedor descarga-grid">
+    <div class="libro-3d"><div class="libro-tapa"><img src="img/portada.webp" alt="Portada del libro Atahualpa" loading="lazy"></div><div class="libro-lomo"></div></div>
+    <div>
+      <h2 class="titulo">Desc&#xe1;rgalo gratis</h2>
+      <p class="bajada">Acceso abierto bajo licencia Creative Commons Atribuci&#xf3;n 4.0: l&#xe9;elo, comp&#xe1;rtelo y &#xfa;salo en clase citando la fuente.</p>
+      <div class="hero-cta"><a class="btn btn-terra" href="libro/atahualpa-memoria-historica.pdf" download>Descargar PDF (13 MB)</a><a class="btn btn-borde" id="doiLink" target="_blank" rel="noopener">Ver en Zenodo</a></div>
+      <dl class="ficha" id="ficha"></dl>
+      <div class="cita-caja"><p class="cita-lbl">C&#xf3;mo citar (APA 7)</p><p id="citaApa"></p><button class="btn btn-chico btn-borde" id="copiarCita">Copiar cita</button></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="tocapu-banda" aria-hidden="true"></div>
+  <div class="contenedor pie-grid">
+    <img src="marca/logo_ingenius_color.png" alt="Ingenius Acad&#xe9;mico" class="pie-logo" loading="lazy">
+    <p>&#xab;Atahualpa: Memoria hist&#xf3;rica a trav&#xe9;s de recursos did&#xe1;cticos digitales&#xbb;. Compilador: Marcelo Proa&#xf1;o Cobos. Editorial Ingenius Acad&#xe9;mico, Guayaquil, Ecuador, 2026. Ilustraciones del libro.</p>
+    <div class="pie-sellos"><img src="marca/licencia_cc_by.svg" alt="Licencia CC BY 4.0" loading="lazy"><img src="marca/openaire_indexed.png" alt="Indexado en OpenAIRE" loading="lazy"></div>
+  </div>
+</footer>
+
+<!-- LECTOR -->
+<div id="lector" class="lector" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lectorTitulo">
+  <div class="lector-fondo" data-cerrar></div>
+  <article class="lector-hoja"><button class="cerrar" data-cerrar aria-label="Cerrar">&#x2715;</button><div id="lectorCuerpo"></div></article>
+</div>
+
+<!-- PANEL DE INSIGNIAS -->
+<div id="panelInsignias" class="lector" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="lector-fondo" data-cerrar></div>
+  <article class="lector-hoja hoja-insignias"><button class="cerrar" data-cerrar aria-label="Cerrar">&#x2715;</button><div id="panelInsCuerpo"></div></article>
+</div>
+
+<!-- VISOR -->
+<div id="visor" class="visor" aria-hidden="true" role="dialog" aria-modal="true">
+  <button class="cerrar" data-cerrar aria-label="Cerrar">&#x2715;</button>
+  <button class="visor-flecha izq" id="visorAnt" aria-label="Anterior">&#x2039;</button>
+  <figure><img id="visorImg" alt=""><figcaption id="visorTxt"></figcaption></figure>
+  <button class="visor-flecha der" id="visorSig" aria-label="Siguiente">&#x203a;</button>
+</div>
+
+<div id="logro" class="logro" role="status" aria-live="polite"></div>
+<div id="aviso" class="aviso" role="status"></div>
+
+<script src="datos.js"></script>
+<script src="juegos/chasqui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
