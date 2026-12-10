@@ -639,7 +639,6 @@ body.menu-abierto #hamburguesa span:nth-child(3){transform:translateY(-6px) rota
 
 /* 10-dic: el mapa no empuja el ancho en celulares de 360 px */
 .mapa-grid>*{min-width:0}
-html{overflow-x:clip}
 
 /* ===== 03 Desde el Ecuador (10-dic) ===== */
 .ecuador-sec{background:linear-gradient(180deg,var(--papel) 0%,var(--papel2) 100%)}
