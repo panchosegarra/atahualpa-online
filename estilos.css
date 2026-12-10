@@ -640,3 +640,70 @@ body.menu-abierto #hamburguesa span:nth-child(3){transform:translateY(-6px) rota
 /* 10-dic: el mapa no empuja el ancho en celulares de 360 px */
 .mapa-grid>*{min-width:0}
 html{overflow-x:clip}
+
+/* ===== 03 Desde el Ecuador (10-dic) ===== */
+.ecuador-sec{background:linear-gradient(180deg,var(--papel) 0%,var(--papel2) 100%)}
+.ec-sub{font-family:var(--t);font-weight:800;font-size:clamp(24px,3vw,34px);letter-spacing:-.02em;color:var(--tierra);margin:70px 0 22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.ec-sub span{font-size:14px;font-weight:600;color:var(--suave);letter-spacing:0}
+.ec-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.ec-intro-img{border:var(--borde);border-radius:var(--r);overflow:hidden;box-shadow:0 8px 0 var(--tierra);aspect-ratio:16/10;background:var(--papel3)}
+.ec-intro-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ec-intro-txt p{font-size:19px}
+.ec-intro-txt blockquote,.ec-origen-pie blockquote{font-family:var(--t);font-weight:700;font-size:clamp(19px,2vw,23px);line-height:1.3;color:var(--terra2);border-left:5px solid var(--mostaza);padding:4px 0 4px 18px;margin:20px 0}
+.ec-origen{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:14px;align-items:stretch}
+.ec-ficha{padding:24px;border-radius:var(--r);border:var(--borde);background:#fff8ec;box-shadow:0 6px 0 var(--tierra);transition:transform .2s}
+.ec-ficha:hover{transform:translateY(-4px)}
+.ec-ficha h4{font-family:var(--t);font-weight:800;font-size:26px;line-height:1.1;color:var(--tierra);margin:8px 0 10px}
+.ec-ficha p{font-size:16px}
+.ec-ficha.sol{background:linear-gradient(160deg,#fbe3b0,#fff8ec 70%)}
+.ec-ficha.tierra{background:linear-gradient(160deg,#cfe0c3,#fff8ec 70%)}
+.ec-ficha.hijo{background:var(--terra);color:#fff8ec}
+.ec-ficha.hijo h4{color:#fff8ec;font-size:30px}
+.ec-ficha.hijo .ec-linaje{background:var(--mostaza);color:var(--tierra)}
+.ec-linaje{display:inline-block;font-family:var(--t);font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--tierra);color:var(--papel)}
+.ec-signo{align-self:center;font-family:var(--t);font-weight:800;font-size:40px;color:var(--terra)}
+.ec-origen-pie{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.ec-origen-pie blockquote{flex:1 1 420px;margin:10px 0}
+.ec-pueblos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start;position:relative}
+.ec-pueblos::before{content:"";position:absolute;left:4%;right:4%;top:48px;border-top:3px dashed var(--tierra);opacity:.35;z-index:0}
+.ec-pueblo{position:relative;z-index:1;text-align:left;font:inherit;color:inherit;cursor:pointer;padding:16px;border-radius:var(--r);border:var(--borde);background:#fff8ec;box-shadow:0 5px 0 var(--tierra);display:flex;flex-direction:column;gap:6px;transition:transform .2s,box-shadow .2s,background .2s}
+.ec-pueblo:hover{transform:translateY(-3px)}
+.ec-pueblo.abierto{background:var(--tierra);color:var(--papel);box-shadow:0 5px 0 var(--terra)}
+.ec-p-img{display:block;width:64px;height:64px;border-radius:50%;overflow:hidden;border:2.5px solid var(--tierra);box-shadow:0 0 0 4px var(--papel)}
+.ec-p-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ec-zona{font-family:var(--t);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--turq)}
+.ec-pueblo.abierto .ec-zona{color:var(--mostaza)}
+.ec-pueblo b{font-family:var(--t);font-weight:800;font-size:22px;line-height:1.1}
+.ec-p-txt{font-size:15px;line-height:1.55}
+.ec-pueblo.abierto .ec-p-txt{display:block;animation:ecAbre .35s ease}
+@keyframes ecAbre{from{opacity:0;transform:translateY(-6px)}}
+.ec-p-txt q{display:block;margin-top:10px;font-style:italic;color:var(--cielo)}
+.ec-pueblo:not(.abierto) .ec-p-txt{display:none}
+.ec-quito{margin-top:70px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:clamp(24px,4vw,44px);border-radius:24px;background:var(--turq);color:#f4fbf8;border:var(--borde);box-shadow:0 8px 0 var(--tierra)}
+.ec-quito h3{font-family:var(--t);font-weight:800;font-size:clamp(28px,4vw,46px);line-height:1;margin:12px 0 14px;color:#fff}
+.ec-quito .ec-linaje{background:var(--mostaza);color:var(--tierra)}
+.ec-quito blockquote{font-family:var(--t);font-weight:800;font-size:clamp(24px,3vw,36px);line-height:1.15;color:#fff;margin-bottom:18px}
+.ec-quito .chip{display:inline-block;text-decoration:none;color:var(--tierra)}
+.ec-memoria{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.ec-mem{border:var(--borde);border-radius:var(--r);background:#fff8ec;overflow:hidden;box-shadow:0 5px 0 var(--tierra)}
+.ec-mem img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:var(--borde)}
+.ec-mem h4{font-family:var(--t);font-weight:800;font-size:19px;color:var(--terra2);padding:12px 14px 0}
+.ec-mem p{font-size:15px;line-height:1.5;padding:4px 14px 16px}
+.ec-cierre{margin:70px auto 0;max-width:900px;text-align:center;font-family:var(--t);font-weight:800;font-size:clamp(22px,3vw,34px);line-height:1.2;color:var(--tierra)}
+.ec-cierre cite{display:block;margin-top:10px;font-size:14px;font-weight:600;font-style:normal;color:var(--suave)}
+@media (max-width:1150px){.ec-memoria{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:960px){
+  .ec-intro,.ec-quito{grid-template-columns:1fr}
+  .ec-origen{grid-template-columns:1fr}
+  .ec-signo{justify-self:center;line-height:1}
+  .ec-pueblos{grid-template-columns:1fr 1fr}
+  .ec-pueblos::before{display:none}
+}
+@media (max-width:640px){
+  .ec-pueblos{grid-template-columns:1fr}
+  .ec-pueblo{display:grid;grid-template-columns:52px 1fr;column-gap:14px;row-gap:2px;align-items:center}
+  .ec-p-img{grid-row:1/3;width:52px;height:52px}
+  .ec-pueblo .ec-p-txt{grid-column:1/-1;margin-top:8px}
+  .ec-memoria{grid-template-columns:1fr 1fr}
+  .ec-intro-txt p{font-size:17px}
+}

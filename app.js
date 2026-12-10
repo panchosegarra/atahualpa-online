@@ -238,6 +238,35 @@ const revisarExplorador = () => { if (exploracion.lugares.size >= D.historia.lug
 })();
 
 /* ---------- 03 Cajamarca ---------- */
+/* ---------- 03 desde el Ecuador ---------- */
+(function ecuador() {
+  const E = D.historia.ecuador; if (!E) return;
+  const leerMas = n => `<button class="chip ec-cap" data-cap="${n}">Leer m\u00e1s en ${CAP(n)} \u2192</button>`;
+  $("#ecIntro").innerHTML = `
+    <figure class="ec-intro-img"><img src="${img(E.intro.img)}" alt="Territorio del norte andino" loading="lazy"></figure>
+    <div class="ec-intro-txt"><p>${esc(E.intro.texto)}</p><blockquote>\u00ab${esc(E.intro.cita)}\u00bb</blockquote>${leerMas(E.intro.capitulo)}</div>`;
+  const O = E.origen, ficha = (x, cls) => `<article class="ec-ficha ${cls}"><span class="ec-linaje">${esc(x.linaje)}</span><h4>${esc(x.nombre)}</h4><p>${esc(x.texto)}</p></article>`;
+  $("#ecOrigen").innerHTML = `${ficha(O.padre, "sol")}<span class="ec-signo" aria-hidden="true">+</span>${ficha(O.madre, "tierra")}<span class="ec-signo" aria-hidden="true">=</span>${ficha(O.hijo, "hijo")}
+    <div class="ec-origen-pie"><blockquote>\u00ab${esc(O.cita)}\u00bb</blockquote>${leerMas(O.capitulo)}</div>`;
+  $("#ecPueblos").innerHTML = E.pueblos.map((p, i) => `
+    <button class="ec-pueblo${i === 0 ? " abierto" : ""}" aria-expanded="${i === 0}">
+      <span class="ec-p-img"><img src="${img(p.img, 1)}" alt="" loading="lazy"></span>
+      <span class="ec-zona">${esc(p.zona)}</span>
+      <b>${esc(p.nombre)}</b>
+      <span class="ec-p-txt"><span>${esc(p.texto)}</span><q>${esc(p.cita)}</q></span>
+    </button>`).join("");
+  $$(".ec-pueblo").forEach(b => b.addEventListener("click", () => {
+    $$(".ec-pueblo").forEach(o => { const s = o === b; o.classList.toggle("abierto", s); o.setAttribute("aria-expanded", s); });
+  }));
+  const Q = E.quito;
+  $("#ecQuito").innerHTML = `<div><span class="ec-linaje">Cap\u00edtulo ${Q.capitulo}</span><h3>${esc(Q.titulo)}</h3><p>${esc(Q.texto)}</p></div>
+    <div class="ec-quito-der"><blockquote>\u00ab${esc(Q.cita)}\u00bb</blockquote><a class="chip" href="#mapa">Ver Quito y el norte en el mapa \u2191</a></div>`;
+  $("#ecMemoria").innerHTML = E.memoria.map(m => `<article class="ec-mem"><img src="${img(m.img, 1)}" alt="" loading="lazy"><h4>${esc(m.titulo)}</h4><p>${esc(m.texto)}</p></article>`).join("");
+  $("#ecCierre").innerHTML = `\u00ab${esc(E.cierre.cita)}\u00bb <cite>${CAP(E.cierre.capitulo)}</cite>`;
+  $$(".ec-cap").forEach(b => b.addEventListener("click", () => abrirLector(+b.dataset.cap)));
+  revelar([$("#ecIntro"), ...$$(".ec-ficha"), ...$$(".ec-pueblo"), $("#ecQuito"), ...$$(".ec-mem")], 70);
+})();
+
 (function cajamarca() {
   const E = D.historia.cajamarca_escenas;
   $("#cajaImgs").innerHTML = E.map((e, i) => `<img src="${img(e.img)}" alt="" ${i ? 'loading="lazy"' : ""} data-i="${i}">`).join("");
