@@ -277,6 +277,7 @@ const revisarExplorador = () => { if (exploracion.lugares.size >= D.historia.lug
     imgs.forEach(m => m.classList.toggle("on", +m.dataset.i === i));
     puntos.forEach((p, k) => p.classList.toggle("on", k === i));
     $$(".escena").forEach(s => s.classList.toggle("on", +s.dataset.i === i));
+    document.dispatchEvent(new CustomEvent("caja-escena", { detail: i }));
     if (marcar) { vistas.add(i); if (vistas.size === E.length) ganar("testigo"); }
   };
   activar(0, false);

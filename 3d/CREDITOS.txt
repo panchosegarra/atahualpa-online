@@ -1,0 +1,2 @@
+Textura Metal048C de ambientCG (https://ambientcg.com/a/Metal048C), licencia CC0 1.0.
+Three.js (MIT): ver lib/Three-LICENSE.txt
