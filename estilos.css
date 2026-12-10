@@ -636,3 +636,7 @@ body.menu-abierto #hamburguesa span:nth-child(3){transform:translateY(-6px) rota
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .revelar{opacity:1;transform:none}
 }
+
+/* 10-dic: el mapa no empuja el ancho en celulares de 360 px */
+.mapa-grid>*{min-width:0}
+html{overflow-x:clip}
