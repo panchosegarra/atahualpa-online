@@ -710,5 +710,6 @@ body.menu-abierto #hamburguesa span:nth-child(3){transform:translateY(-6px) rota
 /* ===== Sol de oro 3D en Cajamarca (10-dic) ===== */
 .sol3d{position:absolute;z-index:1;left:0;top:0;width:60%;height:76%;pointer-events:none;opacity:0;animation:solEntra 1.6s .2s ease forwards}
 @keyframes solEntra{to{opacity:1}}
+.sol3d{-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent),linear-gradient(to right,#000 80%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 72%,transparent),linear-gradient(to right,#000 80%,transparent);mask-composite:intersect}
 .cajamarca.con-sol .caja-velo{background:radial-gradient(ellipse 55% 60% at 28% 42%,rgba(29,22,18,.72),rgba(29,22,18,.35) 70%,transparent),linear-gradient(0deg,rgba(29,22,18,.92),rgba(29,22,18,.1) 50%),linear-gradient(90deg,rgba(29,22,18,.6),transparent 60%)}
 @media (max-width:960px){.sol3d{width:100%;height:62%;top:18%}}
