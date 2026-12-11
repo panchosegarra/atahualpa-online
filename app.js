@@ -98,12 +98,9 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") cerrarModale
 
 /* ---------- precarga ---------- */
 (function precarga() {
-  let p = 0; const pct = $("#precargaPct");
-  const t = setInterval(() => { p = Math.min(p + Math.random() * 16, 96); pct.textContent = Math.round(p) + "%"; }, 100);
-  let hecho = false;
-  const fin = () => { if (hecho) return; hecho = true; clearInterval(t); pct.textContent = "100%"; setTimeout(() => $("#precarga").classList.add("fuera"), 250); };
-  if (document.readyState === "complete") setTimeout(fin, 400); else addEventListener("load", () => setTimeout(fin, 250));
-  setTimeout(fin, 4000);
+  // Sin porcentaje inventado: los quipus y la frase acompa\u00f1an; se sale apenas la p\u00e1gina est\u00e1 armada
+  // (m\u00ednimo ~1,2 s desde que se abri\u00f3 para que la frase se lea), sin esperar a que bajen todas las fotos
+  setTimeout(() => $("#precarga").classList.add("fuera"), Math.max(250, 1200 - performance.now()));
 })();
 
 /* ---------- navegaci\u00f3n ---------- */

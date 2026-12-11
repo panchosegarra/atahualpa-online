@@ -33,6 +33,8 @@ main,header,footer{position:relative;z-index:2}
 /* precarga */
 #precarga{position:fixed;inset:0;z-index:300;background:var(--papel);display:grid;place-items:center;align-content:center;gap:24px;transition:opacity .6s,visibility .6s}
 #precarga.fuera{opacity:0;visibility:hidden}
+#precarga{animation:precargaSegura .01s 7s forwards}
+@keyframes precargaSegura{to{opacity:0;visibility:hidden}}
 .pre-quipu{display:flex;gap:12px;height:120px;border-top:6px solid var(--tierra);width:150px;justify-content:center}
 .pre-quipu i{width:5px;background:var(--terra);border-radius:3px;height:20px;animation:cuerda 1.2s ease-in-out infinite alternate;position:relative}
 .pre-quipu i:nth-child(2n){background:var(--turq)}.pre-quipu i:nth-child(3n){background:var(--mostaza)}
